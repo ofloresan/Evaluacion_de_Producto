@@ -1,0 +1,15 @@
+DATOS INICIALES DEL SISTEMA
+
+El sistema cuenta con registros de ejemplo para realizar pruebas de funcionamiento.
+
+Pacientes: 8
+Profesionales: 5
+Citas medicas: 8
+
+Los datos se encuentran almacenados en los archivos:
+- pacientes.txt
+- profesionales.txt
+- citas.txt
+
+Estos registros permiten comprobar las funciones de registro,
+consulta, busqueda, listado, eliminacion y generacion de reportes.
