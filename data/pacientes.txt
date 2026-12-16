@@ -1,0 +1,8 @@
+1|Ana Maria|Torres Valdivia|952481637|74821563|2002-04-15
+2|Luis Alberto|Mamani Quispe|963725184|82541639|2001-09-20
+3|Camila Fernanda|Rojas Medina|941638275|71638425|1999-06-12
+4|Jose Miguel|Flores Cardenas|974251836|63852147|2000-11-25
+5|Lucia Isabel|Vargas Salazar|986314527|95417263|2003-02-08
+6|Diego Alejandro|Paredes Huanca|951827463|82736154|1998-08-17
+7|Valeria Sofia|Chavez Romero|968413725|74196382|2002-12-03
+8|Andres Felipe|Gutierrez Lopez|973618245|69385217|2001-05-29
