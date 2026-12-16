@@ -1,0 +1,16 @@
+REPORTE DEL SISTEMA DE CITAS MEDICAS
+====================================
+
+PACIENTES REGISTRADOS: 8
+PROFESIONALES REGISTRADOS: 5
+
+LISTADO DE CITAS
+----------------
+Codigo: 1001 | Paciente ID: 1 | Profesional ID: 101 | Fecha: 2026-12-18 | Hora: 09:00 | Motivo: Control general | Estado: Pendiente
+Codigo: 1002 | Paciente ID: 2 | Profesional ID: 102 | Fecha: 2026-12-18 | Hora: 10:30 | Motivo: Consulta pediatrica | Estado: Pendiente
+Codigo: 1003 | Paciente ID: 3 | Profesional ID: 103 | Fecha: 2026-12-19 | Hora: 08:30 | Motivo: Control cardiologico | Estado: Pendiente
+Codigo: 1004 | Paciente ID: 4 | Profesional ID: 104 | Fecha: 2026-12-19 | Hora: 11:00 | Motivo: Revision dermatologica | Estado: Pendiente
+Codigo: 1005 | Paciente ID: 5 | Profesional ID: 105 | Fecha: 2026-12-20 | Hora: 09:30 | Motivo: Evaluacion traumatologica | Estado: Pendiente
+Codigo: 1006 | Paciente ID: 6 | Profesional ID: 101 | Fecha: 2026-12-20 | Hora: 10:30 | Motivo: Consulta general | Estado: Pendiente
+Codigo: 1007 | Paciente ID: 7 | Profesional ID: 103 | Fecha: 2026-12-21 | Hora: 14:00 | Motivo: Evaluacion cardiologica | Estado: Pendiente
+Codigo: 1008 | Paciente ID: 8 | Profesional ID: 102 | Fecha: 2026-12-21 | Hora: 15:30 | Motivo: Control pediatrico | Estado: Pendiente
