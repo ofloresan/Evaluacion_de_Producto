@@ -1,0 +1,5 @@
+101|Carlos Eduardo|Quispe Mendoza|952615438|Medicina general|CMP-12345
+102|Rosa Elena|Flores Valdivia|963824517|Pediatria|CMP-67890
+103|Jorge Antonio|Mendoza Salas|941725836|Cardiologia|CMP-24680
+104|Patricia Isabel|Vargas Cardenas|974638251|Dermatologia|CMP-13579
+105|Miguel Angel|Rojas Paredes|986251437|Traumatologia|CMP-54321
